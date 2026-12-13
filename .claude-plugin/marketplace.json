@@ -1,0 +1,14 @@
+{
+  "name": "paperclip-solo-marketplace",
+  "owner": {
+    "name": "Solo OS Contributors"
+  },
+  "plugins": [
+    {
+      "name": "paperclip-solo",
+      "source": "./",
+      "description": "Paperclip for 1-person companies (20/80 edition): importable Paperclip/Clipmart company template & zero-server agent skills for R&D, sales, stock & cash.",
+      "version": "3.0.0"
+    }
+  ]
+}
