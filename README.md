@@ -27,7 +27,7 @@
 
 ### Option 1 — Run the Deterministic Stock & Cash Tie-Out Engine Locally (3 seconds)
 ```bash
-git clone https://github.com/enzymeXcleaner/paperclip-solo.git
+git clone https://github.com/startoheroproducts/paperclip-solo.git
 cd paperclip-solo
 node scripts/calc_solo_starter.mjs --input examples/sample_starter.json --out-dir outputs/starter_demo
 ```
@@ -38,12 +38,12 @@ node scripts/calc_solo_starter.mjs --input examples/sample_starter.json --out-di
 node scripts/install_skills.mjs --target all
 
 # Or via Agent Skills CLI (skills.sh)
-npx skills add enzymeXcleaner/paperclip-solo -g
+npx skills add startoheroproducts/paperclip-solo -g
 ```
 
 ### Option 3 — Import Into Paperclip / Clipmart
 ```bash
-npx paperclipai company import --from https://github.com/enzymeXcleaner/paperclip-solo/tree/main/paperclip-company
+npx paperclipai company import --from https://github.com/startoheroproducts/paperclip-solo/tree/main/paperclip-company
 ```
 
 ---
