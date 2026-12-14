@@ -18,7 +18,7 @@ node scripts/install_skills.mjs --target all
 
 ### Import thẳng vào Paperclip / Clipmart
 ```bash
-npx paperclipai company import --from https://github.com/enzymeXcleaner/paperclip-solo/tree/main/paperclip-company
+npx paperclipai company import --from https://github.com/startoheroproducts/paperclip-solo/tree/main/paperclip-company
 ```
 
 ---
